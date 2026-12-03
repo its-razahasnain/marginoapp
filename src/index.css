@@ -31,12 +31,13 @@
 
 :root {
   --bg-canvas: #F7F6F2;      /* Ivory */
-  --bg-surface: #FFFFFF;     /* White */
+  --bg-surface: #F8F3EC;     /* White */
   --border-subtle: #E6E4DD;
   --text-primary: #20231F;   /* Ink */
   --text-muted: #85877F;     /* Muted */
   --accent-sage: #668B72;    /* Sage */
   --accent-sage-soft: #91B99A;
+  --bg-card: #EEEADF;
 }
 
 .dark {
@@ -61,6 +62,7 @@
   --color-muted: var(--text-muted);
   --color-sage: var(--accent-sage);
   --color-sage-soft: var(--accent-sage-soft);
+  --color-card: var(--bg-card)
 }
 
 @layer base {
