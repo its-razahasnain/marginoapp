@@ -1,11 +1,11 @@
 import { Moon, Sun } from "lucide-react";
 
-const SidebarTopTheme = () => {
+const SidebarTopTheme = ({theme = "light", onToggleTheme}) => {
+  const isDark = theme === "dark";
   return (
-    <div className="flex gap-1">
-      <Sun color="white" className="hidden"/>
-      <Moon color="white"/>
-    </div>
+    <button type="button" className="shrink-0 rounded-lg p-1.5 text-white/80">
+      {isDark ? <Sun size={18}/> : <Moon size={18}/>}
+    </button>
   );
 };
 

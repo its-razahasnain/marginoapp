@@ -2,7 +2,7 @@ import { Grid2X2, List, Plus } from "lucide-react";
 
 const MiddlePaneToolbar = () => {
   return (
-    <div className="flex w-full min-w-0 items-center justify-between gap-2 border-b border-border px-4 py-2.5 shrink-0">
+    <div className="flex w-full min-w-0 items-center justify-between gap-2 px-4 py-2.5 shrink-0">
       <div className="flex shrink-0 items-center gap-1 rounded-lg border border-border bg-canvas p-1">
         <button className="rounded-md p-1"><Grid2X2 size={15}/></button>
         <button className="rounded-md p-1"><List size={15}/></button>
