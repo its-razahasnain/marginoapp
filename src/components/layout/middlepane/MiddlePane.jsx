@@ -16,7 +16,7 @@ const MiddlePane = (props) => {
         <MiddlePaneFilter />
       </div>
       <div className="min-h-0 flex flex-col px-3 py-2">
-        <MiddlePaneMiddle notes={props.notes}/>
+        <MiddlePaneMiddle notes={props.notes} />
       </div>
     </div>
   );

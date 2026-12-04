@@ -9,6 +9,8 @@ const App = () => {
     return prev_notes ? prev_notes : [];
   });
 
+  const [targetedNote, setTargetedNote] = useState("");
+
   useEffect(() => {
     localStorage.setItem("notes", JSON.stringify(notes));
   }, [notes]);
@@ -16,6 +18,16 @@ const App = () => {
   const addNote = (newNote) => {
     setNotes((prev_notes) => [...prev_notes, newNote]);
   };
+
+  const query = targetedNote.trim().toLowerCase();
+  const filteredNotes = query
+    ? notes.filter(
+        (note) =>
+          note.heading?.toLowerCase().includes(query) ||
+          note.tagline?.toLowerCase().includes(query) ||
+          note.content?.toLowerCase().includes(query),
+      )
+    : notes;
 
   const sections = [
     { section_name: "All Notes", file_count: 24 },
@@ -28,10 +40,14 @@ const App = () => {
   return (
     <div className="grid h-screen grid-cols-1 md:grid-cols-[256px_420px_1fr] bg-canvas text-ink overflow-hidden">
       <aside className="hidden md:flex flex-col bg-sage border-r border-border h-full min-h-0">
-        <Sidebar sections={sections} />
+        <Sidebar
+          sections={sections}
+          onValueChange={setTargetedNote}
+          value={targetedNote}
+        />
       </aside>
       <section className="bg-surface border-r border-border flex flex-col h-full min-h-0">
-        <MiddlePane notes={notes} />
+        <MiddlePane notes={filteredNotes} />
       </section>
       <main className="hidden md:flex md:flex-col bg-canvas h-full min-h-0 overflow-hidden">
         <EditorPane onAddNote={addNote} />

@@ -11,6 +11,10 @@ const NoteCard = (props) => {
       <div className="h-full flex flex-col min-w-0 flex-1 justify-between min-h-20">
         <h3 className="font-serif font-medium text-[16px] leading-snug text-ink truncate">{props.heading}</h3>
         <p className="mt-1 text-xs leading-relaxed text-muted font-sans line-clamp-2 wrap-break-word ">{props.tagline}</p>
+        <div className="mt-2 min-w-0 shrink-0 flex justify-between gap-2">
+          <span className="bg-sage flex items-center px-2.5 py-0.5 border border-border rounded-full text-xs text-white font-normal font-sans truncate">Productivity</span>
+          <span className="shrink-0 font-sans text-[11px] tabular-nums text-muted">Today</span>
+        </div>
       </div>
       
 
