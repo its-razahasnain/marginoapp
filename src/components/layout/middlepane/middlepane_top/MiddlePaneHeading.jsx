@@ -1,10 +1,10 @@
 const MiddlePaneHeading = () => {
   return (
-    <div>
-      <h2 className="text-5xl font-serif font-semibold">Your Notes</h2>
-      <p className="text-lg font-sans">
+    <div className="min-w-0 flex-1">
+      <h2 className="text-2xl font-serif font-medium truncate leading-tight text-ink">Your Notes</h2>
+      <span className="mt-0.5 font-sans text-xs sm:text-sm text-muted truncate">
         A home for all your thoughts and ideas.
-      </p>
+      </span>
     </div>
   );
 };

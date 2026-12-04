@@ -33,7 +33,7 @@ const EditorPane = ({ onAddNote }) => {
   };
 
   return (
-    <form onSubmit={submitHandler} className="w-3/5 py-10 px-15">
+    <form onSubmit={submitHandler} className="">
       <ToolbarButton />
       <EditorPaneTop
         heading={noteHeading}

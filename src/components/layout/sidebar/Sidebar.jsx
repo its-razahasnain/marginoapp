@@ -3,7 +3,7 @@ import SidebarTop from "./sidebar_top/SidebarTop";
 
 const Sidebar = (props) => {
   return (
-    <div className="bg-sage w-1/5 h-screen border-r-border">
+    <div className="px-3 py-4 h-full flex flex-col">
       <SidebarTop />
       <SidebarMiddle sections={props.sections} />
     </div>

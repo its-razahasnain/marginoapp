@@ -1,7 +1,7 @@
 const MiddlePaneTotal = () => {
   return (
-    <div className="px-3 py-2 border-border rounded-lg bg-muted">
-        <p className="text-white font-semibold">24 Notes</p>
+    <div className="p-2 border border-border rounded-lg bg-muted shrink-0 whitespace-nowrap">
+        <p className="font-sans text-white text-xs font-medium tabular-nums">24 Notes</p>
     </div>
   )
 }

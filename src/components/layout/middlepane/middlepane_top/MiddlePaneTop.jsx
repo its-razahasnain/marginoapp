@@ -1,15 +1,11 @@
-import MiddlePaneFilter from "./MiddlePaneFilter";
 import MiddlePaneHeading from "./MiddlePaneHeading";
 import MiddlePaneTotal from "./MiddlePaneTotal";
 
 const MiddlePaneTop = () => {
   return (
-    <div className="flex flex-col items-center justify-center h-1/4 gap-4 border-b border-border">
+    <div className="min-w-0 flex items-start justify-between shrink-0 p-2 gap-4 w-full">
       <MiddlePaneHeading />
-      <div className="flex w-full items-center justify-between">
-        <MiddlePaneFilter />
-        <MiddlePaneTotal />
-      </div>
+      <MiddlePaneTotal />
     </div>
   );
 };

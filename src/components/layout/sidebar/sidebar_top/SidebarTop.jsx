@@ -3,7 +3,7 @@ import SidebarTopTheme from "./SidebarTopTheme";
 
 const SidebarTop = () => {
   return (
-    <div className="w-full flex items-center justify-between py-4 px-3 border-b border-border">
+    <div className="flex items-center justify-between py-1.5 border-b border-border shrink-0">
       <SidebarTopLogo />
       <SidebarTopTheme />
     </div>

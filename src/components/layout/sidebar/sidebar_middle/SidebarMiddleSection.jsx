@@ -2,10 +2,11 @@ import Sections from "./Sections";
 
 const SidebarMiddleSection = (props) => {
   return (
-    <div className="w-full h-80 flex flex-col items-center justify-evenly py-5 flex-nowrap shrink-0 overflow-y-auto border-b border-border">
-      {props.sections.map(function (section) {
+    <div className="flex-1 min-h-0 overflow-y-auto flex flex-col gap-3 pr-2 custom-scrollbar">
+      {props.sections.map(function (section, idx) {
         return (
           <Sections
+            key={idx}
             section_name={section.section_name}
             file_count={section.file_count}
           />

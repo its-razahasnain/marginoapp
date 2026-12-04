@@ -2,13 +2,13 @@ import { Search } from "lucide-react";
 
 const SidebarMiddleSearch = () => {
   return (
-    <div className="px-3 pt-5 w-full">
-      <div className="flex justify-center w-full border-2 border-border py-2 rounded-full px-3 gap-2">
-        <Search color="white" />
+    <div>
+      <div className="flex justify-center border-2 border-border rounded-lg gap-2 items-center py-1.5 px-3">
+        <Search color="white" size={15} className="shrink-0"/>
         <input
           type="text"
           placeholder="Search Notes...."
-          className="text-white w-2/3 border-none outline-none text-semibold"
+          className="text-white border-none outline-none text-semibold min-w-0 truncate"
         />
       </div>
     </div>

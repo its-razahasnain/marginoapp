@@ -22,14 +22,20 @@ const App = () => {
     { section_name: "Favorites", file_count: 5 },
     { section_name: "Recently Edited", file_count: 8 },
     { section_name: "Archive", file_count: 0 },
-    { section_name: "Traah", file_count: 0 },
+    { section_name: "Trash", file_count: 0 },
   ];
 
   return (
-    <div className="bg-canvas h-screen w-full flex">
-      <Sidebar sections={sections} />
-      <MiddlePane notes={notes} />
-      <EditorPane onAddNote={addNote} />
+    <div className="grid h-screen grid-cols-1 md:grid-cols-[256px_420px_1fr] bg-canvas text-ink overflow-hidden">
+      <aside className="hidden md:flex flex-col bg-sage border-r border-border h-full min-h-0">
+        <Sidebar sections={sections} />
+      </aside>
+      <section className="bg-surface border-r border-border flex flex-col h-full min-h-0">
+        <MiddlePane notes={notes} />
+      </section>
+      <main className="">
+        <EditorPane onAddNote={addNote} />
+      </main>
     </div>
   );
 };
