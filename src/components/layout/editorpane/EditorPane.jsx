@@ -33,7 +33,7 @@ const EditorPane = ({ onAddNote }) => {
   };
 
   return (
-    <form onSubmit={submitHandler} className="">
+    <form onSubmit={submitHandler} className="flex h-full min-h-0 flex-1 flex-col bg-canvas">
       <ToolbarButton />
       <EditorPaneTop
         heading={noteHeading}

@@ -33,7 +33,7 @@ const App = () => {
       <section className="bg-surface border-r border-border flex flex-col h-full min-h-0">
         <MiddlePane notes={notes} />
       </section>
-      <main className="">
+      <main className="hidden md:flex md:flex-col bg-canvas h-full min-h-0 overflow-hidden">
         <EditorPane onAddNote={addNote} />
       </main>
     </div>

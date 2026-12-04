@@ -1,12 +1,12 @@
 const EditorPaneHeading = (props) => {
   return (
-    <div>
+    <div className="w-full min-w-0">
       <input
         type="text"
-        placeholder="Heading Here.."
+        placeholder="Untitled note.."
         value={props.heading}
         onChange={(e) => props.setHeading(e.target.value)}
-        className="w-full flex-wrap border-0 outline-0 text-5xl text-black font-serif font-semibold"
+        className="w-full min-w-0 bg-transparent font-serif text-3xl md:text-4xl font-semibold leading-tight tracking-tight text-ink placeholder:text-muted/40 border-0 outline-none"
       />
     </div>
   );
