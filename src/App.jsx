@@ -16,7 +16,7 @@ const App = () => {
   }, [notes]);
 
   const addNote = (newNote) => {
-    setNotes((prev_notes) => [...prev_notes, newNote]);
+    setNotes((prev_notes) => [newNote, ...prev_notes]);
   };
 
   const query = targetedNote.trim().toLowerCase();
@@ -30,7 +30,7 @@ const App = () => {
     : notes;
 
   const sections = [
-    { section_name: "All Notes", file_count: 24 },
+    { section_name: "All Notes", file_count: notes.length },
     { section_name: "Favorites", file_count: 5 },
     { section_name: "Recently Edited", file_count: 8 },
     { section_name: "Archive", file_count: 0 },
@@ -47,7 +47,7 @@ const App = () => {
         />
       </aside>
       <section className="bg-surface border-r border-border flex flex-col h-full min-h-0">
-        <MiddlePane notes={filteredNotes} />
+        <MiddlePane notes={filteredNotes} notesCount={notes.length} />
       </section>
       <main className="hidden md:flex md:flex-col bg-canvas h-full min-h-0 overflow-hidden">
         <EditorPane onAddNote={addNote} />

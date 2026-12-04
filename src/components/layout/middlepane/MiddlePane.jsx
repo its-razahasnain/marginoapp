@@ -10,7 +10,7 @@ const MiddlePane = (props) => {
         <MiddlePaneToolbar />
       </div>
       <div className="flex items-start justify-between gap-2 px-4 pt-3.5 pb-2 border-b border-border">
-        <MiddlePaneTop />
+        <MiddlePaneTop notesCount = {props.notesCount}/>
       </div>
       <div className="flex items-center gap-1.5 border-b border-border px-4 py-2.5">
         <MiddlePaneFilter />
