@@ -11,18 +11,23 @@ const EditorPane = ({ onAddNote }) => {
   const submitHandler = (e) => {
     e.preventDefault();
 
-    if (noteHeading.trim() == "") {
+    const heading = noteHeading.trim()
+    const tagline = noteTagline.trim()
+    const content = noteContent.trim()
+
+    if (!heading) {
       alert("Heading can't be empty!");
       return;
-    } else if (noteTagline.trim() == "") {
+    } else if (!tagline) {
       alert("Tagline can't be empty!");
       return;
-    } else if (noteContent.trim() == "") {
+    } else if (!content) {
       alert("Content can't be empty!");
       return;
     }
 
     onAddNote({
+      createdAt: new Date().toLocaleDateString("en-PK"),
       heading: noteHeading,
       tagline: noteTagline,
       content: noteContent,
@@ -33,7 +38,10 @@ const EditorPane = ({ onAddNote }) => {
   };
 
   return (
-    <form onSubmit={submitHandler} className="flex h-full min-h-0 flex-1 flex-col bg-canvas">
+    <form
+      onSubmit={submitHandler}
+      className="flex h-full min-h-0 flex-1 flex-col bg-canvas"
+    >
       <ToolbarButton />
       <EditorPaneTop
         heading={noteHeading}
