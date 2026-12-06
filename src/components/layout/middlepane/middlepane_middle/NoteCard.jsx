@@ -5,7 +5,8 @@ const NoteCard = (props) => {
   const formatDateLabel = (createdAt) => {
     if (!createdAt) return "No Date";
 
-    const datePart = createdAt.split(",")[0];
+    const datePart = new Date(createdAt).toLocaleDateString("en-PK");
+    console.log(datePart)
     const todayStr = new Date().toLocaleDateString("en-PK")
 
     const yesterday = new Date();

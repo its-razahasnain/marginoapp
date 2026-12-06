@@ -11,9 +11,9 @@ const EditorPane = ({ onAddNote }) => {
   const submitHandler = (e) => {
     e.preventDefault();
 
-    const heading = noteHeading.trim()
-    const tagline = noteTagline.trim()
-    const content = noteContent.trim()
+    const heading = noteHeading.trim();
+    const tagline = noteTagline.trim();
+    const content = noteContent.trim();
 
     if (!heading) {
       alert("Heading can't be empty!");
@@ -27,7 +27,7 @@ const EditorPane = ({ onAddNote }) => {
     }
 
     onAddNote({
-      createdAt: new Date().toLocaleDateString("en-PK"),
+      createdAt: new Date().toISOString(),
       heading: noteHeading,
       tagline: noteTagline,
       content: noteContent,

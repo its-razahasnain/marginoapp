@@ -10,6 +10,7 @@ const App = () => {
   });
 
   const [targetedNote, setTargetedNote] = useState("");
+  const [sortFilterValue, setSortFilterValue] = useState("byLatest");
 
   useEffect(() => {
     localStorage.setItem("notes", JSON.stringify(notes));
@@ -47,7 +48,12 @@ const App = () => {
         />
       </aside>
       <section className="bg-surface border-r border-border flex flex-col h-full min-h-0">
-        <MiddlePane notes={filteredNotes} notesCount={notes.length} />
+        <MiddlePane
+          notes={filteredNotes}
+          notesCount={notes.length}
+          sortFilterValue={sortFilterValue}
+          onSortFilterChange={setSortFilterValue}
+        />
       </section>
       <main className="hidden md:flex md:flex-col bg-canvas h-full min-h-0 overflow-hidden">
         <EditorPane onAddNote={addNote} />
